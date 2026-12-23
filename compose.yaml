@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: azotrace
+      POSTGRES_USER: azotrace
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Definir POSTGRES_PASSWORD}
+    volumes:
+      - azotrace_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U azotrace -d azotrace"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  app:
+    build: .
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3140
+      DATABASE_URL: ${DATABASE_URL:?Definir DATABASE_URL}
+      APP_ORIGIN: ${APP_ORIGIN:?Definir APP_ORIGIN HTTPS}
+    ports:
+      - "127.0.0.1:3140:3140"
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  azotrace_db:

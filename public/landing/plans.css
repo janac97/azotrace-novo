@@ -1,0 +1,26 @@
+.plan-v7-grid{--plan-surface:#fff;--plan-text:var(--azotrace-superadmin-dark, #172033);--plan-muted:var(--azotrace-superadmin-primary, #586577);--plan-border:var(--azotrace-superadmin-soft, #dce4ed);--plan-divider:var(--azotrace-superadmin-soft, #edf1f5);--plan-accent:var(--azotrace-superadmin-primary, #277a9c);--plan-badge-bg:var(--azotrace-superadmin-soft, #eaf1ff);--plan-badge-text:var(--azotrace-superadmin-primary, #234d87);--plan-check:var(--azotrace-superadmin-primary, #198557);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;font-family:system-ui,sans-serif;color:var(--plan-text);text-align:left}
+html.dark .plan-v7-grid{--plan-surface:var(--azotrace-superadmin-dark, #1f2937);--plan-text:#f3f4f6;--plan-muted:var(--azotrace-superadmin-light, #b6c2d2);--plan-border:var(--azotrace-superadmin-primary, #475569);--plan-divider:var(--azotrace-superadmin-primary, #374151);--plan-accent:var(--azotrace-superadmin-primary, #60a5fa);--plan-badge-bg:var(--azotrace-superadmin-primary, #233c64);--plan-badge-text:var(--azotrace-superadmin-soft, #dbeafe);--plan-check:var(--azotrace-superadmin-primary, #6ee7b7)}
+.plan-v7-card{position:relative;display:flex;flex-direction:column;padding:28px;border:1px solid var(--plan-border);border-radius:18px;background:var(--plan-surface);color:var(--plan-text);box-shadow:0 8px 24px #17203308}
+.plan-v7-recommended{border:2px solid var(--plan-accent)}
+.plan-v7-badge{align-self:flex-start;background:var(--plan-badge-bg);color:var(--plan-badge-text);border-radius:24px;padding:5px 10px;font-size:12px;font-weight:700}
+/* Cores locais prevalecem sobre as regras globais da landing para h3/p/li/span. */
+.plan-v7-grid .plan-v7-card h3{color:var(--plan-text)!important;font-size:25px;margin:18px 0 8px}
+.plan-v7-grid .plan-v7-description{color:var(--plan-muted)!important;line-height:1.5;min-height:66px}
+.plan-v7-price{color:var(--plan-text);font-size:29px;font-weight:800;letter-spacing:-.04em;line-height:1.3}
+.plan-v7-grid .plan-v7-price span{color:var(--plan-text)!important;font-size:13px;font-weight:500;letter-spacing:0}
+.plan-v7-grid .plan-v7-monthly{font-size:12px;color:var(--plan-muted)!important;line-height:1.6}
+.plan-v7-card ul{list-style:none;padding:0;margin:20px 0 26px;flex:1}
+.plan-v7-grid .plan-v7-card li{color:var(--plan-text)!important;padding:9px 0 9px 20px;position:relative;font-size:14px;line-height:1.45;border-bottom:1px solid var(--plan-divider)}
+.plan-v7-card li:before{content:'✓';position:absolute;left:0;color:var(--plan-check)}
+.plan-v7-grid .plan-v7-card button,.plan-v7-grid .plan-v7-card a{display:block;width:100%;box-sizing:border-box;text-align:center;text-decoration:none;background:#284265;color:white!important;border:0;border-radius:9px;padding:13px;cursor:pointer;font-size:14px;font-weight:700}
+.plan-v7-grid .plan-v7-recommended button,.plan-v7-grid .plan-v7-recommended a{background:#277a9c}
+.plan-v7-card button:disabled{opacity:.55;cursor:default}
+.plan-v7-card a:focus-visible,.plan-v7-card button:focus-visible{outline:3px solid var(--azotrace-superadmin-primary, #60a5fa);outline-offset:4px}
+@media(max-width:1000px){.plan-v7-grid{gap:12px}.plan-v7-card{padding:20px}.plan-v7-price{font-size:24px}}
+@media(max-width:740px){.plan-v7-grid{grid-template-columns:1fr}.plan-v7-grid .plan-v7-description{min-height:0}.plan-v7-price{font-size:30px}}
+
+.plan-v7-grid .plan-v7-card :is(a,button){transition:filter 160ms ease,transform 160ms ease,box-shadow 160ms ease;}
+@media(hover:hover){.plan-v7-grid .plan-v7-card :is(a,button:not(:disabled)):hover{filter:brightness(.88);transform:translateY(-2px);box-shadow:0 5px 12px rgba(0,0,0,.25);}}
+.plan-v7-grid .plan-v7-card :is(a,button:not(:disabled)):active{filter:brightness(.82);transform:translateY(0);box-shadow:none;}
+.plan-v7-grid .plan-v7-card :is(a,button):focus-visible{outline:3px solid var(--azotrace-link-color);outline-offset:4px;}
+@media(prefers-reduced-motion:reduce){.plan-v7-grid .plan-v7-card :is(a,button){transition:none;}.plan-v7-grid .plan-v7-card :is(a,button:not(:disabled)):hover{transform:none;}}

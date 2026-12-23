@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{background:#edf4f2;color:#16382e;font:16px/1.55 system-ui,sans-serif;margin:0;padding:24px}
+main{max-width:570px;margin:3vh auto 0;background:white;border:1px solid #cbdcd6;border-radius:16px;padding:clamp(20px,6vw,36px)}
+.brand{font-weight:750;color:#197366}
+h1{font-size:clamp(26px,7vw,36px);line-height:1.15;overflow-wrap:anywhere}
+p{overflow-wrap:anywhere}
+button{width:100%;margin-top:12px;padding:14px 18px;font:inherit;font-weight:700;color:white;background:#186957;border:0;border-radius:8px;cursor:pointer}
+button:focus-visible{outline:2px solid #186957;outline-offset:3px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;background:#edf4f2;padding:14px;border-radius:8px}
+dt,label{font-weight:700}
+dd{margin:0;overflow-wrap:anywhere}
+label{display:block;margin:10px 0}
+input,textarea{display:block;width:100%;margin-top:5px;border:1px solid #9bb9ad;border-radius:7px;padding:10px;font:inherit}
+canvas,.receipt-signature{display:block;width:100%;height:auto;aspect-ratio:8/3;border:1px solid #9bb9ad;border-radius:7px;touch-action:none}
+button.secondary{width:auto;color:#16382e;background:#edf4f2;padding:8px 12px}
+[role=alert]:empty{display:none}

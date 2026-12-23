@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finalizar Compra · Azotrace</title>
+  <link rel="stylesheet" href="/checkout/purchase.css">
+  <script src="/checkout/purchase.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Finalizar Compra</h1>
+    <p class="subtitle">Preencha os dados para finalizar a compra do plano <span id="selected-plan"></span></p>
+    <div class="checkout-grid">
+      <form class="card" id="purchase-form">
+        <h2>Dados Pessoais</h2>
+        <div class="field"><label for="name">Nome Completo *</label><input id="name" name="name" required maxlength="150" autocomplete="name"></div>
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required maxlength="254" autocomplete="email"></div>
+        <div class="field"><label for="confirm-email">Confirmar email *</label><input id="confirm-email" name="confirmEmail" type="email" required maxlength="254" autocomplete="off" aria-describedby="email-error">
+          <p id="email-error" class="error" hidden>Os emails não coincidem</p>
+        </div>
+        <div class="field"><label for="phone">Telefone/Telemóvel *</label><input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{9}" required maxlength="9" autocomplete="tel-national"></div>
+        <div class="field"><label for="nif" id="nif-label">NIF *</label><input id="nif" name="nif" inputmode="numeric" pattern="[1-9][0-9]{8}" required maxlength="9" autocomplete="off"></div>
+        <p class="nif-help">Preencha pelo menos um NIF. Se indicar ambos, o NIF da empresa será usado na faturação.</p>
+        <div class="field" id="personal-address"><label for="address">Morada *</label><input id="address" name="address" required maxlength="300" autocomplete="street-address"></div>
+        <div class="field"><label class="checkbox"><input type="checkbox" id="commercial"> É comercial?</label></div>
+        <fieldset id="company-fields" hidden>
+          <div class="company-title">Dados da Empresa</div>
+          <div class="field"><label for="company">Nome da Empresa *</label><input id="company" name="company" maxlength="150" autocomplete="organization"></div>
+          <div class="field"><label for="company-nif">NIF da empresa</label><input id="company-nif" name="companyNif" inputmode="numeric" pattern="[1-9][0-9]{8}" maxlength="9" autocomplete="off"></div>
+          <div class="field"><label for="company-address">Morada da Empresa *</label><input id="company-address" name="companyAddress" maxlength="300" autocomplete="section-company street-address"></div>
+        </fieldset>
+        <div class="field setup">
+          <label class="checkbox"><input type="checkbox" id="setup">
+            <span>Formação e apoio na configuração <small id="setup-price"></small></span>
+          </label>
+        </div>
+        <button id="pay" disabled>Pagar Agora</button>
+        <p id="payment-status" class="error feedback" role="status"></p>
+        <p id="email-reminder" class="error feedback" hidden>Corrija o erro antes de continuar</p>
+      </form>
+      <aside>
+        <section class="card summary">
+          <h2>Resumo do Plano e Extra</h2>
+          <p id="plan-name" class="plan"></p>
+          <p class="includes">Inclui:</p>
+          <ul id="plan-features"></ul>
+          <div class="breakdown">
+            <div class="row"><span>Plano Anual</span><span id="annual"></span></div>
+            <div class="row tax"><span>IVA (<span id="vat"></span>%)</span><span id="annual-vat"></span></div>
+            <div id="setup-summary" hidden>
+              <div class="row setup-charge"><span>+ Pacote Configuração</span><span id="setup-subtotal"></span></div>
+              <div class="row tax setup-tax"><span>IVA Configuração (<span id="setup-vat-rate"></span>%)</span><span id="setup-vat"></span></div>
+            </div>
+            <div class="row total"><span>Total</span><span id="total"></span></div>
+            <p class="note">* IVA incluído a <span id="note-vat"></span>% · Pagamento anual</p>
+          </div>
+          <p class="secure">Pagamento seguro via Stripe</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

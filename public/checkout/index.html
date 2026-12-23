@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planos e ativação · Azotrace</title>
+  <link rel="stylesheet" href="/checkout/checkout.css">
+  <script src="/checkout/checkout.js" defer></script>
+</head>
+<body>
+  <header><a href="/"><img src="/logo.webp" width="46" height="46" alt="Azotrace"></a><a href="/entrar">Entrar</a></header>
+  <main>
+    <section id="activation" hidden>
+      <h1>Ativar conta</h1>
+      <p>Assim que o Stripe confirmar o pagamento, recebes uma chave no email indicado na compra. Se o email demorar, verifica também o spam.</p>
+      <form id="verify-form">
+        <label for="key">Chave de ativação</label>
+        <input id="key" name="key" required maxlength="100" autocomplete="off" spellcheck="false">
+        <button>Validar chave</button>
+      </form>
+      <form id="account-form" hidden>
+        <p id="account-email"></p>
+        <label for="name">O teu nome</label>
+        <input id="name" name="name" required maxlength="150" autocomplete="name">
+        <label for="password">Palavra-passe</label>
+        <div class="password">
+          <input id="password" name="password" type="password" required minlength="12" maxlength="200" autocomplete="new-password" aria-describedby="password-hint">
+          <button type="button" id="toggle-password" aria-controls="password" aria-pressed="false">Mostrar</button>
+        </div>
+        <small id="password-hint">Usa pelo menos 12 caracteres.</small>
+        <button>Criar conta</button>
+      </form>
+    </section>
+    <p id="status" role="status" aria-live="polite"></p>
+    <a id="login" href="/entrar" hidden>Entrar na minha conta</a>
+  </main>
+</body>
+</html>

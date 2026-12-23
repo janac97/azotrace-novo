@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #172f32;
+  background: #eff5f2;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header {
+  max-width: 62rem;
+  margin: auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header img { display: block; object-fit: contain; }
+main {
+  width: min(36rem, calc(100% - 2rem));
+  margin: 1rem auto 3rem;
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  background: white;
+  border: 1px solid #d5e4de;
+  border-radius: 1rem;
+}
+h1 { margin: .5rem 0; line-height: 1.2; }
+a { color: #075e50; }
+form { display: grid; gap: .55rem; margin: 1.5rem 0; }
+[hidden] { display: none !important; }
+label { font-weight: 600; margin-top: .35rem; }
+input, select, button {
+  font: inherit;
+  border-radius: .45rem;
+  border: 1px solid #aebfba;
+  padding: .6rem .75rem;
+  min-width: 0;
+}
+button { background: #0b6759; color: white; cursor: pointer; border-color: #0b6759; }
+form > button { margin-top: .55rem; }
+button:disabled { opacity: .6; cursor: default; }
+:focus-visible { outline: 2px solid #0b6759; outline-offset: 3px; }
+.password { display: flex; gap: .5rem; }
+.password input { flex: 1; }
+.password button { color: #075e50; background: white; }
+#price { margin: 0; }
+#status:empty { display: none; }

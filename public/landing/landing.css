@@ -1,0 +1,654 @@
+:where(.landing-site) * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.landing-site {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #fff;
+}
+
+/* Botão Entrar */
+:where(.landing-site) .btn-login {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 2px solid var(--azotrace-superadmin-primary, #234D87);
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: var(--azotrace-superadmin-primary, #234D87);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+:where(.landing-site) .btn-login:hover {
+    background: var(--azotrace-superadmin-primary, #234D87) !important;
+    color: #FFFFFF !important;
+    cursor: pointer;
+}
+
+/* Cabeçalho Fixo */
+:where(.landing-site) .header {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+:where(.landing-site) .navbar-nav .nav-link {
+    color: var(--azotrace-superadmin-primary, #234D87) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+}
+
+:where(.landing-site) .navbar-nav .nav-link:hover,
+:where(.landing-site) .navbar-nav .nav-link.active {
+    color: var(--azotrace-superadmin-primary, #173A63) !important;
+}
+
+/* Hero Section */
+:where(.landing-site) .hero {
+    background: #FFFFFF;
+    padding: 60px 0 60px 0;
+    text-align: center;
+}
+
+:where(.landing-site) .hero-title {
+    color: var(--azotrace-superadmin-primary, #234D87);
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+:where(.landing-site) .hero-desc {
+    color: #555;
+    font-size: 1.2rem;
+}
+
+:where(.landing-site) .hero-logo {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 35px;
+}
+
+/* Estilização Geral de Secções */
+:where(.landing-site) section {
+    padding: 80px 0;
+}
+
+:where(.landing-site) .section-title {
+    margin-bottom: 50px;
+}
+
+:where(.landing-site) .section-title span {
+    color: var(--azotrace-superadmin-primary, #234D87);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+:where(.landing-site) .section-title h2 {
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+/* Cartões Unificados (Features, Team, Pricing) */
+:where(.landing-site) .single-feature,
+:where(.landing-site) .single-team,
+:where(.landing-site) .single-pricing {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    height: 100%;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+:where(.landing-site) .single-feature:hover,
+:where(.landing-site) .single-team:hover,
+:where(.landing-site) .single-pricing:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+:where(.landing-site) #feature {
+    padding-top: 120px;
+    margin-top: 40px;
+}
+
+/* Ícones */
+:where(.landing-site) .feature-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+
+:where(.landing-site) .feature-desc {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+:where(.landing-site) .feature-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: var(--azotrace-superadmin-soft, #eef6ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+:where(.landing-site) .feature-icon i {
+    font-size: 38px;
+    color: var(--azotrace-superadmin-primary, #234D87);
+    transition: .3s;
+}
+
+:where(.landing-site) .single-feature:hover .feature-icon,
+:where(.landing-site) .single-team:hover .feature-icon {
+    background: var(--azotrace-superadmin-primary, #234D87);
+    transform: translateY(-5px);
+}
+
+:where(.landing-site) .single-feature:hover .feature-icon i,
+:where(.landing-site) .single-team:hover .feature-icon i {
+    color: #fff;
+}
+
+/* Preçários */
+:where(.landing-site) .single-pricing.active {
+    border: 2px solid var(--azotrace-superadmin-primary, #234D87);
+    position: relative;
+}
+
+:where(.landing-site) .popular-tag {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #84C46A;
+    color: #333;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 15px;
+    border-radius: 20px;
+}
+
+:where(.landing-site) .pricing-header h3 {
+    font-size: 1.1rem;
+    color: #6666;
+}
+
+:where(.landing-site) .pricing-header h4 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--azotrace-superadmin-primary, #234D87);
+    margin: 15px 0;
+}
+
+:where(.landing-site) .pricing-body ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+:where(.landing-site) .pricing-body li {
+    padding: 10px 0;
+    color: #555;
+    border-bottom: 1px dashed #eee;
+}
+
+/* Botões Customizados */
+:where(.landing-site) .main-btn {
+    display: block;
+    width: 100%;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+:where(.landing-site) .border-btn {
+    border: 2px solid var(--azotrace-superadmin-primary, #234D87);
+    background: transparent;
+    color: var(--azotrace-superadmin-primary, #234D87) !important;
+}
+
+:where(.landing-site) .border-btn:hover {
+    background: var(--azotrace-superadmin-primary, #234D87);
+    color: white !important;
+}
+
+:where(.landing-site) .white-btn {
+    background: var(--azotrace-superadmin-primary, #234D87);
+    color: white !important;
+}
+
+:where(.landing-site) .white-btn:hover {
+    background: var(--azotrace-superadmin-primary, #173A63);
+}
+
+/* VANTAGENS */
+:where(.landing-site) .advantages-section {
+    padding: 100px 0;
+    background: #fff;
+}
+
+:where(.landing-site) .advantages-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 2px 1fr;
+    gap: 60px;
+    align-items: start;
+    margin-top: 70px;
+}
+
+:where(.landing-site) .divider {
+    background: var(--azotrace-superadmin-soft, #d9e3ef);
+    width: 2px;
+    min-height: 320px;
+}
+
+:where(.landing-site) .advantages-column h3 {
+    color: var(--azotrace-superadmin-primary, #234D87);
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+:where(.landing-site) .advantages-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+:where(.landing-site) .advantages-column li {
+    position: relative;
+    padding: 12px 0 12px 35px;
+    font-size: 17px;
+    color: #555;
+}
+
+:where(.landing-site) .advantages-column li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #84C46A;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Alinhamentos */
+:where(.landing-site) .left {
+    text-align: right;
+}
+
+:where(.landing-site) .left li {
+    padding-right: 35px;
+    padding-left: 0;
+}
+
+:where(.landing-site) .left li::before {
+    left: auto;
+    right: 0;
+}
+
+:where(.landing-site) .right {
+    text-align: left;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    :where(.landing-site) .advantages-wrapper {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    :where(.landing-site) .divider {
+        display: none;
+    }
+    :where(.landing-site) .left,
+    :where(.landing-site) .right {
+        text-align: left;
+    }
+    :where(.landing-site) .left li {
+        padding-left: 35px;
+        padding-right: 0;
+    }
+    :where(.landing-site) .left li::before {
+        left: 0;
+        right: auto;
+    }
+}
+
+/* Rodapé */
+:where(.landing-site) .footer {
+    background: var(--azotrace-superadmin-primary, #173A63);
+    color: #fff;
+    padding: 70px 0 20px;
+}
+
+:where(.landing-site) .footer h5 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+:where(.landing-site) .footer p {
+    color: rgba(255, 255, 255, .8);
+}
+
+:where(.landing-site) .footer a {
+    color: rgba(255, 255, 255, .8);
+    text-decoration: none;
+    transition: .3s;
+}
+
+:where(.landing-site) .footer a:hover {
+    color: #84C46A;
+}
+
+:where(.landing-site) .footer ul li {
+    margin-bottom: 10px;
+}
+
+:where(.landing-site) .footer i {
+    color: #84C46A;
+    width: 22px;
+}
+
+/* Responsividade Avançada */
+@media (max-width: 991.98px) {
+    :where(.landing-site) .hero {
+        padding: 120px 0 70px 0;
+    }
+    :where(.landing-site) .hero-title {
+        font-size: 2.2rem;
+    }
+    :where(.landing-site) .navbar-collapse {
+        background: var(--azotrace-superadmin-primary, #0052a3);
+        padding: 20px;
+        border-radius: 8px;
+        margin-top: 10px;
+    }
+}
+
+/* ==========================
+   SOBRE A AZOTRACE
+========================== */
+:where(.landing-site) .about-section {
+    padding: 80px 20px;
+    background: var(--azotrace-superadmin-soft, #EEF5FC);
+    text-align: center;
+}
+
+:where(.landing-site) .about-section .container {
+    max-width: 900px;
+    margin: auto;
+}
+
+:where(.landing-site) .section-subtitle {
+    color: var(--azotrace-superadmin-primary, #234D87);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    
+}
+
+:where(.landing-site) .about-section h2 {
+   margin-top: 10px;
+    font-weight: 700;
+    text-align: center;
+}
+
+:where(.landing-site) .about-section p {
+    font-size: 1.05rem;
+    color: var(--azotrace-superadmin-primary, #4b5563);
+    line-height: 1.8;
+    max-width: 850px;
+}
+
+:where(.landing-site) .about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+:where(.landing-site) .about-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+:where(.landing-site) .about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .12);
+}
+
+:where(.landing-site) .about-card h3 {
+    color: var(--azotrace-superadmin-primary, #0052a3);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+:where(.landing-site) .about-card p {
+    font-size: 1rem;
+    color: var(--azotrace-superadmin-primary, #6b7280);
+    line-height: 1.7;
+}
+
+:where(.landing-site) .about-section p,
+:where(.landing-site) .about-card p {
+    height: auto;
+    overflow: visible;
+    display: block;
+    white-space: normal;
+}
+
+@media (max-width: 768px) {
+    :where(.landing-site) .about-section {
+        padding: 60px 20px;
+    }
+    :where(.landing-site) .about-section h2 {
+        font-size: 1.9rem;
+    }
+    :where(.landing-site) .about-card {
+        padding: 25px;
+    }
+}
+
+/* FAQ */
+:where(.landing-site) #faq {
+    padding: 100px 0;
+    background: #fff;
+}
+
+:where(.landing-site) .faq-subtitle {
+    max-width: 700px;
+    margin: 15px auto 20px;
+    color: #666;
+    text-align: center;
+}
+
+:where(.landing-site) .faq-accordion .accordion-item {
+    border: none;
+    border-bottom: 1px solid #E5E7EB;
+    border-radius: 0;
+    background: transparent;
+    margin-bottom: 0;
+    box-shadow: none;
+}
+
+:where(.landing-site) .faq-accordion .accordion-button {
+    background: transparent;
+    color: var(--azotrace-superadmin-primary, #234D87);
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 0;
+    box-shadow: none;
+}
+
+:where(.landing-site) .faq-accordion .accordion-button:not(.collapsed) {
+    background: transparent;
+    color: var(--azotrace-superadmin-primary, #234D87);
+}
+
+:where(.landing-site) .faq-accordion .accordion-button:hover {
+    color: var(--azotrace-superadmin-primary, #173A63);
+}
+
+:where(.landing-site) .faq-accordion .accordion-button:focus {
+    box-shadow: none;
+}
+
+:where(.landing-site) .faq-accordion .accordion-body {
+    padding: 0 0 20px 0;
+    color: #666;
+    line-height: 1.8;
+    background: transparent;
+}
+
+:where(.landing-site) #faq h4 {
+    color: var(--azotrace-superadmin-primary, #234D87);
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Remove o fundo azul do Bootstrap */
+:where(.landing-site) .accordion-button:not(.collapsed)::after {
+    filter: none;
+}
+
+@media (max-width: 991.98px) {
+    :where(.landing-site) #faq .row {
+        --bs-gutter-y: 0;
+    }
+    :where(.landing-site) #faq .col-lg-6 + .col-lg-6 {
+        margin-top: 0;
+        padding-top: 0;
+    }
+    :where(.landing-site) #faq .faq-accordion {
+        margin-top: 0;
+    }
+}
+
+:where(.landing-site) #sobre {
+    background: var(--azotrace-superadmin-soft, #EEF5FC);
+}
+
+:where(.landing-site) #vantagens {
+    background: #FFFFFF;
+}
+
+:where(.landing-site) #feature {
+    background: var(--azotrace-superadmin-soft, #EEF5FC);
+}
+
+:where(.landing-site) #pricing {
+    background: #FFFFFF;
+}
+
+:where(.landing-site) #faq {
+    background: var(--azotrace-superadmin-soft, #EEF5FC);
+}
+
+:where(.landing-site) .footer {
+    background: var(--azotrace-superadmin-primary, #173A63);
+    color: #fff;
+}
+
+/* ==========================
+   MODO ESCURO GLOBAL TOTAL
+========================== */
+html[data-theme="dark"] .landing-site,
+html[data-theme="dark"] .landing-site {
+    background-color: var(--azotrace-superadmin-dark, #111827) !important;
+    color: #f3f4f6 !important;
+}
+
+html[data-theme="dark"] .landing-site .hero,
+html[data-theme="dark"] .landing-site .about-section,
+html[data-theme="dark"] .landing-site .advantages-section,
+html[data-theme="dark"] .landing-site #feature,
+html[data-theme="dark"] .landing-site #pricing,
+html[data-theme="dark"] .landing-site #faq,
+html[data-theme="dark"] .landing-site #sobre,
+html[data-theme="dark"] .landing-site #vantagens,
+html[data-theme="dark"] .landing-site .footer,
+html[data-theme="dark"] .landing-site .header {
+    background-color: var(--azotrace-superadmin-dark, #111827) !important;
+    color: #f3f4f6 !important;
+}
+
+html[data-theme="dark"] .landing-site .single-feature,
+html[data-theme="dark"] .landing-site .single-team,
+html[data-theme="dark"] .landing-site .single-pricing,
+html[data-theme="dark"] .landing-site .about-card {
+    background-color: var(--azotrace-superadmin-dark, #1f2937) !important;
+    color: #f3f4f6 !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5) !important;
+    border: 1px solid var(--azotrace-superadmin-primary, #374151) !important;
+}
+
+html[data-theme="dark"] .landing-site p, 
+html[data-theme="dark"] .landing-site span, 
+html[data-theme="dark"] .landing-site li, 
+html[data-theme="dark"] .landing-site .hero-desc, 
+html[data-theme="dark"] .landing-site .feature-desc, 
+html[data-theme="dark"] .landing-site .faq-subtitle, 
+html[data-theme="dark"] .landing-site .pricing-header h3, 
+html[data-theme="dark"] .landing-site .about-card p, 
+html[data-theme="dark"] .landing-site .footer p, 
+html[data-theme="dark"] .landing-site .footer a {
+    color: var(--azotrace-superadmin-primary, #9ca3af) !important;
+}
+
+html[data-theme="dark"] .landing-site h1, 
+html[data-theme="dark"] .landing-site h2, 
+html[data-theme="dark"] .landing-site h3, 
+html[data-theme="dark"] .landing-site h4, 
+html[data-theme="dark"] .landing-site h5, 
+html[data-theme="dark"] .landing-site h6, 
+html[data-theme="dark"] .landing-site .hero-title, 
+html[data-theme="dark"] .landing-site .about-section h2, 
+html[data-theme="dark"] .landing-site .footer h5 {
+    color: #ffffff !important;
+}
+
+/* ==========================
+   LINHA DIVISÓRIA FAQ / FOOTER (Modo Escuro)
+========================== */
+html[data-theme="dark"] .landing-site #faq,
+html[data-theme="dark"] .landing-site .footer {
+    border-top: 1px solid var(--azotrace-superadmin-primary, #374151) !important; /* Cria a linha de separação */
+}
+
+.landing-site {background:var(--bg-primary);color:var(--text-primary);}
+html[data-theme="dark"] .landing-site :is(p,span,li,h1,h2,h3,h4,h5,h6) {color:inherit !important;}
+html[data-theme="dark"] .landing-site :is(.hero,.about-section,.advantages-section,#feature,#pricing,#faq,#sobre,#vantagens,.header,.footer) {background:var(--bg-primary)!important;color:var(--text-primary)!important;}
+html[data-theme="dark"] .landing-site :is(.single-feature,.single-team,.single-pricing,.about-card,.accordion-item,.accordion-button,.navbar) {background:var(--bg-card)!important;color:var(--text-primary)!important;}
+html[data-theme="dark"] .landing-site .navbar-nav .nav-link,html[data-theme="dark"] .landing-site .navbar-nav .nav-link:hover,html[data-theme="dark"] .landing-site .navbar-nav .nav-link.active{color:var(--azotrace-link-color)!important}
+
+html[data-theme="dark"] .landing-site .hero-desc,html[data-theme="dark"] .landing-site .footer p,html[data-theme="dark"] .landing-site .footer a{color:var(--text-secondary)!important}
+
+.landing-site .landing-login-button:hover,.landing-site .landing-login-button:focus-visible{background:var(--azotrace-superadmin-primary, #284265)!important;color:#fff!important;}
+.landing-site .landing-login-button:focus-visible{outline:3px solid var(--azotrace-link-color);outline-offset:3px;}
+
+/* Separate landing sections in dark mode, retaining the light-mode design. */
+html[data-theme="dark"] .landing-site :is(#home,#vantagens,#pricing){background:#1f2937!important;}
+html[data-theme="dark"] .landing-site :is(#about,#feature,#faq){background:#242f3f!important;}
+html[data-theme="dark"] .landing-site :is(#about,#feature,#faq){border-top:1px solid #323f50;border-bottom:1px solid #323f50;}
+html[data-theme="dark"] .landing-site #contact{background:#192331!important;border-top:1px solid var(--border-color);}
+
+html[data-theme="dark"] .landing-site.landing-site :is(h1,h2,h3,h4,h5,h6){color:var(--text-primary)!important;}
+html[data-theme="dark"] .landing-site.landing-site :is(p,li,small,label,dt,dd),html[data-theme="dark"] .landing-site.landing-site :is(.section-title span,.section-subtitle,.hero-desc,.feature-desc,.faq-subtitle){color:var(--text-secondary)!important;}

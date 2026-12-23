@@ -1,0 +1,345 @@
+:root {
+  --bg-primary: #f3f4f6;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --text-primary: var(--azotrace-superadmin-dark, #111827);
+  --text-secondary: var(--azotrace-superadmin-primary, #6b7280);
+  --text-muted: var(--azotrace-superadmin-primary, #9ca3af);
+  --border-color: #e5e7eb;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --shadow-hover: rgba(0, 0, 0, 0.15);
+}
+
+html[data-theme="dark"] {
+  --bg-primary: var(--azotrace-superadmin-dark, #111827);
+  --bg-secondary: var(--azotrace-superadmin-dark, #1f2937);
+  --bg-card: var(--azotrace-superadmin-dark, #1f2937);
+  --text-primary: #e5e7eb;
+  --text-secondary: var(--azotrace-superadmin-primary, #9ca3af);
+  --text-muted: var(--azotrace-superadmin-primary, #6b7280);
+  --border-color: var(--azotrace-superadmin-primary, #374151);
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --shadow-hover: rgba(0, 0, 0, 0.5);
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px var(--shadow-color);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 6px var(--shadow-hover);
+}
+
+input, select, textarea {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--business-accent, var(--azotrace-business-accent, #277a9c));
+  outline: none;
+}
+
+table {
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+
+thead tr {
+  background: var(--bg-secondary);
+}
+
+tbody tr {
+  border-bottom: 1px solid var(--border-color);
+}
+
+tbody tr:hover {
+  background: var(--bg-secondary);
+}
+
+button {
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Keep the viewport width identical when switching themes. */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+
+/* Scrollbar para modo escuro */
+[data-theme="dark"] ::-webkit-scrollbar {
+  width: 8px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: var(--azotrace-superadmin-dark, #1f2937);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: var(--azotrace-superadmin-primary, #374151);
+  border-radius: 4px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--azotrace-superadmin-primary, #4b5563);
+}
+
+/* ==========================
+   ESTILOS ESPECÍFICOS AZOTRACE
+========================== */
+
+/* Botão Entrar */
+.btn-login {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 2px solid var(--azotrace-superadmin-primary, #234D87);
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: var(--azotrace-superadmin-primary, #234D87);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+.btn-login:hover {
+    background: var(--azotrace-superadmin-primary, #234D87) !important;
+    color: #FFFFFF !important;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    background: #FFFFFF;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.hero-title {
+    color: var(--azotrace-superadmin-primary, #234D87);
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.hero-desc {
+    color: #555;
+    font-size: 1.2rem;
+}
+
+.hero-logo {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 35px;
+}
+
+/* Secções Gerais */
+section {
+    padding: 80px 0;
+}
+
+.section-title span {
+    color: var(--azotrace-superadmin-primary, #234D87);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.section-title h2 {
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+/* Cartões de Funcionalidades e Preços */
+.single-feature,
+.single-team,
+.single-pricing {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    height: 100%;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.single-feature:hover,
+.single-team:hover,
+.single-pricing:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* VANTAGENS */
+.advantages-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 2px 1fr;
+    gap: 60px;
+    align-items: start;
+    margin-top: 70px;
+}
+
+.divider {
+    background: var(--azotrace-superadmin-soft, #d9e3ef);
+    width: 2px;
+    min-height: 320px;
+}
+
+.advantages-column h3 {
+    color: var(--azotrace-superadmin-primary, #234D87);
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.advantages-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.advantages-column li {
+    position: relative;
+    padding: 12px 0 12px 35px;
+    font-size: 17px;
+    color: #555;
+}
+
+.advantages-column li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #84C46A;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Rodapé */
+.footer {
+    background: var(--azotrace-superadmin-primary, #173A63);
+    color: #fff;
+    padding: 70px 0 20px;
+}
+
+.footer a {
+    color: rgba(255, 255, 255, .8);
+    text-decoration: none;
+    transition: .3s;
+}
+
+.footer a:hover {
+    color: #84C46A;
+}
+/* Ligações sem estilo próprio mantêm o azul da marca, mesmo depois de visitadas. */
+:root { --azotrace-link-color: var(--azotrace-superadmin-primary, #277A9C); }
+html[data-theme="dark"] { --azotrace-link-color: var(--azotrace-superadmin-light, #9dc5e5); }
+:where(a:any-link) { color: var(--azotrace-link-color); }
+
+/* Paleta exclusiva do Superadmin: não se aplica ao Admin nem às páginas públicas. */
+[data-azotrace-role="superadmin"] {
+  --azotrace-link-color: #284265;
+  --azotrace-superadmin-primary: #284265;
+  --azotrace-superadmin-soft: #e8edf3;
+  --azotrace-superadmin-light: #b6c4d5;
+  --azotrace-superadmin-dark: #16283e;
+}
+
+/* Back and cancel actions use neutral surfaces in both themes. */
+[data-azotrace-back][data-azotrace-back] {
+ color:var(--azotrace-business-accent,var(--azotrace-superadmin-primary,#277a9c)) !important;background:transparent !important;border:0 !important;box-shadow:none !important;
+}
+[data-azotrace-back][data-azotrace-back]:hover {background:transparent !important;text-decoration:underline;}
+[data-azotrace-back][data-azotrace-back] svg {color:inherit;}
+[data-azotrace-back][data-azotrace-back]:focus-visible {outline:2px solid var(--text-secondary) !important;outline-offset:3px;}
+
+/* Shared readable theme colours. */
+:root { --text-primary:#17243b; --text-secondary:#526174; --text-muted:#627086; }
+html[data-theme="dark"] { --bg-primary:#111c2c; --bg-secondary:#1b293c; --bg-card:#1b293c; --text-primary:#edf2fa; --text-secondary:#bac7da; --text-muted:#a7b6cc; --border-color:#3c4c63; }
+html[data-theme="dark"] [data-azotrace-role="superadmin"] { --azotrace-link-color:#a8caff; }
+input::placeholder, textarea::placeholder { color:var(--text-muted); opacity:1; }
+
+/* Status messages pair text and surface in both themes. */
+:root {--ui-danger-text:#9f2626;--ui-danger-bg:#fff0f0;--ui-success-text:#166534;--ui-success-bg:#eaf7ef;--ui-warning-text:#80590d;--ui-warning-bg:#fff7e4;}
+html[data-theme="dark"] {--ui-danger-text:#ffb4b4;--ui-danger-bg:#44252d;--ui-success-text:#a5e6bd;--ui-success-bg:#173b2b;--ui-warning-text:#f8d58b;--ui-warning-bg:#403621;}
+
+/* Paired surfaces and text shared across public and authenticated pages. */
+:root {color-scheme:light;--azotrace-link-color:#245b87;--card:var(--bg-card);--ui-info-bg:#eaf2ff;--ui-info-text:#234c86;}
+html[data-theme="dark"] {color-scheme:dark;--azotrace-link-color:#a8caff;--ui-info-bg:#203753;--ui-info-text:#c2dcff;}
+html[data-theme="light"] [data-azotrace-role="superadmin"] {--azotrace-link-color:#284265;}
+html[data-theme="dark"] [data-azotrace-role="superadmin"] {--azotrace-link-color:#a8caff;}
+input,select,textarea,option,optgroup {color:var(--text-primary);background-color:var(--bg-secondary);}
+input::placeholder,textarea::placeholder {color:var(--text-muted);opacity:1;}
+input:disabled,select:disabled,textarea:disabled {color:var(--text-secondary);-webkit-text-fill-color:var(--text-secondary);}
+input:focus-visible,select:focus-visible,textarea:focus-visible {outline:2px solid var(--business-accent,var(--azotrace-business-accent,#277a9c));outline-offset:2px;}
+.hero,.single-feature,.single-team,.single-pricing {background:var(--bg-card);color:var(--text-primary);}
+.hero-title,.section-title span,.advantages-column h3 {color:var(--azotrace-link-color);}
+.hero-desc,.advantages-column li {color:var(--text-secondary);}
+
+/* Dark surfaces use the sidebar grey consistently across routes. */
+html[data-theme="dark"]{--bg-primary:#1f2937;--bg-secondary:#273244;--bg-card:#273244;--border-color:#495568;--azotrace-superadmin-dark:#1f2937;}
+html[data-theme="dark"] [data-azotrace-role="superadmin"]{--azotrace-superadmin-dark:#1f2937;}
+
+/* Neutral readable text in dark mode; brand surfaces keep their colour. */
+html[data-theme="dark"]{--text-primary:#f3f4f6;--text-secondary:#c6cbd3;--text-muted:#adb5c2;--azotrace-link-color:#d1d5db;--azotrace-superadmin-light:#c6cbd3;--azotrace-superadmin-soft:#e5e7eb;--ui-danger-text:#f3f4f6;--ui-success-text:#f3f4f6;--ui-warning-text:#f3f4f6;--ui-info-text:#d1d5db;}
+html[data-theme="dark"] [data-azotrace-role="superadmin"]{--azotrace-link-color:#d1d5db;--azotrace-superadmin-light:#c6cbd3;--azotrace-superadmin-soft:#e5e7eb;}
+
+/* Theme colours switch together; ordinary hover/menu motion remains unchanged. */
+html[data-theme-changing],
+html[data-theme-changing] *,
+html[data-theme-changing] *::before,
+html[data-theme-changing] *::after {
+  transition: none !important;
+}
+
+/* Dashboard sections do not inherit the 80 px spacing of public pages.
+   Component classes and inline padding still take precedence. */
+:where([data-azotrace-role]) section{padding:0}
+
+/* Native controls and keyboard focus follow the business colour; the logo is the fallback. */
+input,select,textarea,button,progress {accent-color:var(--business-accent,var(--azotrace-business-accent,#277a9c));}
+input:focus,select:focus,textarea:focus {
+ border-color:var(--business-accent,var(--azotrace-business-accent,#277a9c)) !important;
+ --tw-ring-color:var(--business-accent,var(--azotrace-business-accent,#277a9c)) !important;
+ box-shadow:0 0 0 2px color-mix(in srgb,var(--business-accent,var(--azotrace-business-accent,#277a9c)) 22%,transparent) !important;
+}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visible {
+ outline:2px solid var(--business-accent,var(--azotrace-business-accent,#277a9c)) !important;
+ outline-offset:3px;
+ --tw-ring-color:var(--business-accent,var(--azotrace-business-accent,#277a9c)) !important;
+}
+/* Legacy blue/sky utility classes use tones of the Azotrace logo. */
+:root {
+ --color-blue-50:#f0f7f8;
+ --color-blue-100:#dfeef2;
+ --color-blue-200:#bedde6;
+ --color-blue-300:#91c4d4;
+ --color-blue-400:#59a4bd;
+ --color-blue-500:#277a9c;
+ --color-blue-600:#277a9c;
+ --color-blue-700:#235f79;
+ --color-blue-800:#284265;
+ --color-blue-900:#20374f;
+ --color-blue-950:#16283e;
+ --color-sky-50:#f0f7f8;
+ --color-sky-100:#dfeef2;
+ --color-sky-200:#bedde6;
+ --color-sky-300:#91c4d4;
+ --color-sky-400:#59a4bd;
+ --color-sky-500:#277a9c;
+ --color-sky-600:#277a9c;
+ --color-sky-700:#235f79;
+ --color-sky-800:#284265;
+ --color-sky-900:#20374f;
+ --color-sky-950:#16283e;
+}
